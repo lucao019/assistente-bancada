@@ -45,7 +45,7 @@
     },
     "extraResources": [
       {
-        "from": "H:/IA/llama",
+        "from": "../llama",
         "to": "ia/llama",
         "filter": [
           "llama-server.exe",
@@ -53,11 +53,11 @@
         ]
       },
       {
-        "from": "H:/IA/models/qwen2.5-vl-3b",
+        "from": "../models/qwen2.5-vl-3b",
         "to": "ia/models/qwen2.5-vl-3b"
       },
       {
-        "from": "H:/IA/ocr",
+        "from": "../ocr",
         "to": "ia/ocr",
         "filter": [
           "tesseract.exe",
@@ -65,7 +65,7 @@
         ]
       },
       {
-        "from": "H:/IA/poppler/poppler-26.09.0/Library/bin",
+        "from": "../poppler/poppler-26.09.0/Library/bin",
         "to": "ia/poppler/poppler-26.09.0/Library/bin",
         "filter": [
           "pdftoppm.exe",

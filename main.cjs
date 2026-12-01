@@ -3,12 +3,11 @@ const { spawn, fork }                = require('child_process')
 const path                           = require('path')
 const { createServer }               = require('net')
 
-// Caminhos absolutos dos componentes externos
-// Em desenvolvimento: __dirname = H:\IA\assistente-bancada
+// Em desenvolvimento, os componentes externos ficam na raiz do projeto IA.
 // Em produção (empacotado): process.resourcesPath aponta para resources/
 const BASE = app.isPackaged
   ? path.join(process.resourcesPath, 'ia')
-  : 'H:\\IA'
+  : path.resolve(__dirname, '..')
 
 const LLAMA_SERVER = path.join(BASE, 'llama', 'llama-server.exe')
 const MODEL_PATH   = path.join(BASE, 'models', 'qwen2.5-vl-3b', 'Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf')
